@@ -18,7 +18,7 @@ An indicative **£70** covers one public page at three agreed viewport widths, a
 
 **GitHub issues are public.** To ask about availability, give only the page type, preferred widths and delivery week. Leave out files, URLs, client details and contact information. A GitHub account is required for inquiries but not for downloads.
 
-[Request a visual review estimate](https://github.com/macouinea-web/visual-review-demos/issues/new?title=Visual%20review%20estimate&body=Public%20inquiry%20only.%20Do%20not%20include%20files%2C%20links%2C%20names%2C%20contact%20details%2C%20credentials%20or%20client%20information.%0A%0APage%20type%20(product%2C%20landing%2C%20other)%3A%20%0AThree%20viewport%20widths%20in%20CSS%20pixels%20(or%20suggest%20defaults)%3A%20%0APreferred%20delivery%20week%3A%20%0A%0APlease%20confirm%20scope%20and%20price%20before%20any%20work.) · No order or payment is created. Work starts only after separate written agreement.
+[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **visual review · £70**. Only your email and service choice are required. No files, GitHub account or payment needed. Work starts only after separate written agreement.
 
 ## Thumbnail comparison
 
