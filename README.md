@@ -1,0 +1,23 @@
+# Visual review demos
+
+Compare two screenshots or pick a video thumbnail without sending drafts to a server. Each free demo is a standalone HTML file with sample images. Extract the whole ZIP and open the HTML file in a modern desktop browser with JavaScript enabled.
+
+## Before and after screenshots
+
+[Download Release Pair · one pair](https://github.com/macouinea-web/visual-review-demos/raw/refs/heads/main/Release-Pair.zip)
+
+Open **Release-Pair.html**, choose **Try sample** and switch to **Changes**. Record a decision and note, then export an HTML report. Inspect your report before sharing it. A pixel change can be intentional.
+
+[Release Pair Studio · USD 39](https://macouinea.gumroad.com/l/jqavly?utm_source=github&utm_medium=readme&utm_campaign=visual_review) handles up to 20 pairs in a single workspace.
+
+## Thumbnail comparison
+
+[Download Glanceboard · one video](https://github.com/macouinea-web/visual-review-demos/raw/refs/heads/main/Glanceboard.zip)
+
+Open **Glanceboard.html**, compare three drafts at sidebar size, then switch to grayscale. Run the one-second recall test with a fresh viewer. The PNG sheet exports the original colors. This exercise does not predict click-through rates.
+
+[Glanceboard Studio · USD 19](https://macouinea.gumroad.com/l/gmjqwy?utm_source=github&utm_medium=readme&utm_campaign=visual_review) adds project files, recommendations and a client report for up to 12 videos.
+
+## Before sharing
+
+Use still images you have permission to process. Save exports before closing the tab. The tools run locally. Choosing a store link opens Gumroad. You can share your exported work with clients. The applications themselves are not for redistribution or resale. See Start.txt in each ZIP.
