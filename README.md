@@ -4,7 +4,7 @@ Compare two screenshots or pick a video thumbnail without sending drafts to a se
 
 ## Before and after screenshots
 
-[Download Release Pair · one pair](https://github.com/macouinea-web/visual-review-demos/raw/refs/heads/main/Release-Pair.zip)
+[Download Release Pair · one pair](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Release-Pair.zip)
 
 Open **Release-Pair.html**, choose **Try sample** and switch to **Changes**. Record a decision and note, then export an HTML report. Inspect your report before sharing it. A pixel change can be intentional.
 
@@ -22,9 +22,11 @@ An indicative **£70** covers one public page at three agreed viewport widths, a
 
 ## Thumbnail comparison
 
-[Download Glanceboard · one video](https://github.com/macouinea-web/visual-review-demos/raw/refs/heads/main/Glanceboard.zip)
+[Download Glanceboard · one video](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Glanceboard.zip)
 
 Open **Glanceboard.html**, compare three drafts at sidebar size, then switch to grayscale. Run the one-second recall test with a fresh viewer. The PNG sheet exports the original colors. This exercise does not predict click-through rates.
+
+[Inspect a sample client report (ZIP)](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Client-review.zip) · Extract the file and open Sample-review.html to see the selected thumbnail and the reasons behind it.
 
 [Glanceboard Studio · USD 19](https://macouinea.gumroad.com/l/gmjqwy?utm_source=github&utm_medium=readme&utm_campaign=visual_review) adds project files, recommendations and a client report for up to 12 videos.
 
