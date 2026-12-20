@@ -16,9 +16,24 @@ Open **Release-Pair.html**, choose **Try sample** and switch to **Changes**. Rec
 
 An indicative **£70** covers one public page at three agreed viewport widths, annotated findings and one retest after your changes. Desktop browser checks only. No account access, testing on physical devices or code changes. Work is AI-assisted and coordinated in writing.
 
-[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **visual review · £70**. Only your email and service choice are required. No files, GitHub account or payment needed. Work starts only after separate written agreement.
+[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **£70 · Visual review**. Only your email and service choice are required. No files, GitHub account or payment needed. Work starts only after separate written agreement.
 
 **Keep project details private.** Use the form above for quotes. GitHub issues are public. Please use fictional examples for bug reports and keep client names, files and contact details out of them.
+
+## TakeShape migration checklist for a product page
+
+[TakeShape’s shutdown notice](https://www.takeshape.io/shutdown) lists **15 January 2027** as the last export day. The ZIP contains asset records, not the image files. A page can look perfect today while still loading images from the old service.
+
+| Check before switching over | What to record | When to hold the release |
+| --- | --- | --- |
+| Match the old reference to the new product page | SKU, product name and pack size | Same title, different variant or quantity |
+| Compare at 390, 768 and 1440 CSS pixels | Hero image, price, unit label and buy button at each width | A blank image, hidden unit or clipped action at any width |
+| Have your developer verify the image source at each width | The host of the image the browser actually selected, including responsive variants | A selected file still depends on the retiring service, even if visible |
+| Recheck the same view after changes | Before and after images with a decision for each finding | A previously passing width now fails |
+
+For example, a new desktop image can load correctly while the small-screen version still points to the old host. Keep a separate **source unconfirmed** note until the developer checks it. Screenshots alone cannot prove migration is complete.
+
+**Want the visual checks done for you?** [Request a one-page review](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) and choose **£70 · Visual review**. After the quote request, share a public page URL and an approved reference screenshot by arrangement. The review covers visible differences and one retest. Your team handles exports, file hosting, source verification and fixes. Independent service, unaffiliated with TakeShape.
 
 ## Thumbnail comparison
 
