@@ -16,9 +16,9 @@ Open **Release-Pair.html**, choose **Try sample** and switch to **Changes**. Rec
 
 An indicative **£70** covers one public page at three agreed viewport widths, annotated findings and one retest after your changes. Desktop browser checks only. No account access, testing on physical devices or code changes. Work is AI-assisted and coordinated in writing.
 
-**GitHub issues are public.** To ask about availability, give only the page type, preferred widths and delivery week. Leave out files, URLs, client details and contact information. A GitHub account is required for inquiries but not for downloads.
-
 [Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **visual review · £70**. Only your email and service choice are required. No files, GitHub account or payment needed. Work starts only after separate written agreement.
+
+**Keep project details private.** Use the form above for quotes. GitHub issues are public. Please use fictional examples for bug reports and keep client names, files and contact details out of them.
 
 ## Thumbnail comparison
 
