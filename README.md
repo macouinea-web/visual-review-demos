@@ -1,50 +1,42 @@
 # Visual review demos
 
-Compare two screenshots or pick a video thumbnail without sending drafts to a server. Each free demo is a standalone HTML file with sample images. Extract the whole ZIP and open the HTML file in a modern desktop browser with JavaScript enabled.
+Compare screenshots or choose a thumbnail on your computer. Both free demos include samples and work offline. Extract the ZIP and open the HTML file in a desktop browser with JavaScript enabled.
 
 ## Before and after screenshots
 
-[Download Release Pair · one pair](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Release-Pair.zip)
+**Can we ship this page?** In this [two-page example (PDF)](Orbit-review.pdf), a longer title gets cut off at 390 px and the second line of the label spills below the buy button. Turn to page two to see the fixes.
 
-Open **Release-Pair.html**, choose **Try sample** and switch to **Changes**. Record a decision and note, then export an HTML report. Inspect your report before sharing it. A pixel change can be intentional.
+[Try Release Pair free · one screenshot pair](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Release-Pair.zip)
 
-[Release Pair Studio · USD 39](https://macouinea.gumroad.com/l/jqavly?utm_source=github&utm_medium=readme&utm_campaign=visual_review) handles up to 20 pairs in a single workspace.
+[Release Pair Studio · USD 39](https://macouinea.gumroad.com/l/jqavly?utm_source=github&utm_medium=readme&utm_campaign=visual_review)
 
-## Need a second check before release?
+Open **Release-Pair.html**, select **Try sample**, then **Changes**. Check whether the highlighted differences matter, choose a verdict and export your notes as an HTML report. Studio groups up to 20 pairs in one workspace.
 
-[View the two-page client report (PDF)](Orbit-review.pdf) for a fictional shop. A longer title was cut off and the purchase button clipped its label. The second page shows the retest.
+## Thumbnail comparison
 
-An indicative **£70** covers one public page at three agreed viewport widths, annotated findings and one retest after your changes. Desktop browser checks only. No account access, testing on physical devices or code changes. Work is AI-assisted and coordinated in writing.
+**Which draft still reads at sidebar size?** Here’s the recommendation from the [sample report (ZIP)](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Client-review.zip) for *48 hours alone*.
 
-[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **£70 · Visual review**. Only your email and service choice are required. No files, GitHub account or payment needed. Work starts only after separate written agreement.
+> B keeps the horizon clear and the headline easy to read. Which direction feels closest to the episode?
 
-**Keep project details private.** Use the form above for quotes. GitHub issues are public. Please use fictional examples for bug reports and keep client names, files and contact details out of them.
+[Try Glanceboard free · one video](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Glanceboard.zip)
+
+[Glanceboard Studio · USD 19](https://macouinea.gumroad.com/l/gmjqwy?utm_source=github&utm_medium=readme&utm_campaign=visual_review)
+
+Open **Glanceboard.html**, compare three drafts and switch to grayscale. Ask a fresh viewer what they remember after one second. The PNG export keeps the original colors. This exercise cannot predict click-through rates.
+
+Studio saves projects and combines recommendations for up to 12 videos in a client report.
 
 ## TakeShape migration checklist for a product page
 
 [TakeShape’s shutdown notice](https://www.takeshape.io/shutdown) lists **15 January 2027** as the last export day. The ZIP contains asset records, not the image files. A page can look perfect today while still loading images from the old service.
 
-| Check before switching over | What to record | When to hold the release |
-| --- | --- | --- |
-| Match the old reference to the new product page | SKU, product name and pack size | Same title, different variant or quantity |
-| Compare at 390, 768 and 1440 CSS pixels | Hero image, price, unit label and buy button at each width | A blank image, hidden unit or clipped action at any width |
-| Have your developer verify the image source at each width | The host of the image the browser actually selected, including responsive variants | A selected file still depends on the retiring service, even if visible |
-| Recheck the same view after changes | Before and after images with a decision for each finding | A previously passing width now fails |
-
-For example, a new desktop image can load correctly while the small-screen version still points to the old host. Keep a separate **source unconfirmed** note until the developer checks it. Screenshots alone cannot prove migration is complete.
-
-**Want the visual checks done for you?** [Request a one-page review](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) and choose **£70 · Visual review**. After the quote request, share a public page URL and an approved reference screenshot by arrangement. The review covers visible differences and one retest. Your team handles exports, file hosting, source verification and fixes. Independent service, unaffiliated with TakeShape.
-
-## Thumbnail comparison
-
-[Download Glanceboard · one video](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Glanceboard.zip)
-
-Open **Glanceboard.html**, compare three drafts at sidebar size, then switch to grayscale. Run the one-second recall test with a fresh viewer. The PNG sheet exports the original colors. This exercise does not predict click-through rates.
-
-[Inspect a sample client report (ZIP)](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Client-review.zip) · Extract the file and open Sample-review.html to see the selected thumbnail and the reasons behind it.
-
-[Glanceboard Studio · USD 19](https://macouinea.gumroad.com/l/gmjqwy?utm_source=github&utm_medium=readme&utm_campaign=visual_review) adds project files, recommendations and a client report for up to 12 videos.
+1. **Match the product.** Check the SKU, title and pack size. Two variants can share a title.
+2. **Check three widths.** At 390, 768 and 1440 CSS pixels, look for missing images, hidden units and clipped buttons.
+3. **Verify the image host.** Ask a developer to check which image the browser selects at each width. A mobile image can still depend on the old host even when the desktop version works.
+4. **Retest each width.** Compare the same views after changes. Keep the source marked as unconfirmed until someone verifies the host.
 
 ## Before sharing
 
-Use still images you have permission to process. Save exports before closing the tab. The tools run locally. Choosing a store link opens Gumroad. You can share your exported work with clients. The applications themselves are not for redistribution or resale. See Start.txt in each ZIP.
+Save exports before closing or refreshing the tab. Use images you have permission to process and inspect reports for private details before sharing. You can share your exports. The apps are for your own use and may not be redistributed or resold. See **Start.txt** in each demo. Store links open Gumroad.
+
+GitHub issues are public. Use fictional examples for bug reports.
