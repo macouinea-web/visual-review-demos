@@ -1,16 +1,16 @@
 # Visual review demos
 
-Compare screenshots or choose a thumbnail on your computer. Both free demos include samples and work offline. Extract the ZIP and open the HTML file in a desktop browser with JavaScript enabled.
+[**Compare two screenshots in your browser**](https://macouinea-web.github.io/visual-review-demos/) · No sign-up or installation. Images are processed locally. For confidential work, download the offline copy and review reports before sharing.
 
 ## Before and after screenshots
 
 **Can we ship this page?** In this [two-page example (PDF)](Orbit-review.pdf), a longer title gets cut off at 390 px and the second line of the label spills below the buy button. Turn to page two to see the fixes.
 
-[Try Release Pair free · one screenshot pair](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Release-Pair.zip)
+[Download the free offline version · ZIP](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Release-Pair.zip)
 
 [Release Pair Studio · USD 39](https://macouinea.gumroad.com/l/jqavly?utm_source=github&utm_medium=readme&utm_campaign=visual_review)
 
-Open **Release-Pair.html**, select **Try sample**, then **Changes**. Check whether the highlighted differences matter, choose a verdict and export your notes as an HTML report. Studio groups up to 20 pairs in one workspace.
+In the browser demo, or after extracting the ZIP and opening **Release-Pair.html**, select **Try sample**, then **Changes**. Check whether the highlighted differences matter, choose a verdict and export your notes as an HTML report. Studio groups up to 20 pairs in one workspace.
 
 ## Thumbnail comparison
 
