@@ -8,11 +8,15 @@ Select **Try sample**, then **Changes**. The browser sample flags 8,430 changed 
 
 **Can we ship this page?** In this [two-page example (PDF)](Orbit-review.pdf), a longer title gets cut off at 390 px and the second line of the label spills below the buy button. Turn to page two to see the fixes.
 
-[Download the free offline version · ZIP](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Release-Pair.zip)
+### Offline and batch review
 
-Reviewing one pair at a time? The free version includes the report. For a release with several pages or screen sizes, group up to 20 pairs in one workspace with [Release Pair Studio · USD 39](https://macouinea.gumroad.com/l/jqavly?utm_source=github&utm_medium=readme&utm_campaign=visual_review)
+**One pair at a time · Free**  
+[Download the free offline version · ZIP](https://github.com/macouinea-web/visual-review-demos/releases/download/demo-2026-12-20/Release-Pair.zip). Extract the ZIP and open **Release-Pair.html**. You can export as many individual reports as you need. If you only review one page at a time, keep this version.
 
-To work offline, extract the ZIP and open **Release-Pair.html**.
+**Multiple pages in one report · [Release Pair Studio · USD 39 once](https://macouinea.gumroad.com/l/jqavly?utm_source=github&utm_medium=readme&utm_campaign=visual_review)**  
+For example, review a checkout on mobile and desktop together. Put `mobile.png` and `desktop.png` in each of two folders, one before and one after. Select each set separately. Studio matches the filenames and keeps a verdict and a note for each pair in one offline HTML report.
+
+Up to 20 pairs, 48 MiB of source files total. For each comparison, the larger width times the larger height must fit within 6 million pixels. The maximum side is 16,384 px. Embedded PNG data must stay below 160 MiB. Split large batches if needed. No autosave. Export before closing. One organization may share reports with clients, but not the software.
 
 ## Thumbnail comparison
 
